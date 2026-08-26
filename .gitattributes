@@ -1,0 +1,7 @@
+# Store text consistently in Git while preserving Windows wrapper line endings.
+* text=auto eol=lf
+*.cmd text eol=crlf
+
+# Do not attempt textual diffs or newline conversion for runtime assets.
+*.png binary
+*.xlsx binary

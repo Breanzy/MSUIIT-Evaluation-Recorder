@@ -1,0 +1,57 @@
+# Maven and Java build output
+/target/
+/build/
+/dist/
+/nbbuild/
+/nbdist/
+*.class
+*.jar
+dependency-reduced-pom.xml
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+
+# NetBeans machine-local state (the retained .form file lives under legacy/)
+/nbproject/private/
+/.nb-gradle/
+
+# Java IDE metadata generated locally
+.classpath
+.project
+.settings/
+.factorypath
+/bin/
+.idea/
+*.iml
+.vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/settings.json
+!.vscode/tasks.json
+
+# Logs, temporary files, and operating-system metadata
+*.log
+*.tmp
+*.swp
+*~
+.DS_Store
+Thumbs.db
+
+# Student records and generated evaluation workbooks
+*.xlsx
+*.XLSX
+*.xls
+*.XLS
+*.xlsm
+*.xlsb
+~$*
+/data/
+/records/
+/output/
+/outputs/
+
+# The designated runtime template is the sole spreadsheet source asset.
+# It still requires the rights review described in RIGHTS-AND-PRIVACY.md.
+!src/main/resources/templates/evaluation-template.xlsx
