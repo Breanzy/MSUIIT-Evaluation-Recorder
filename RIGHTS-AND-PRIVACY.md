@@ -1,9 +1,11 @@
 # Rights and privacy review
 
-## Publication hold
+## Course-project status
 
-Do not make this repository public until an authorized project owner has completed
-the rights and privacy checks below. A successful build is not publication approval.
+The project owner has confirmed that the MSU-IIT name, logo, and evaluation-record
+layout may be used for this course project. They are included only to meet the
+course requirement and do not make this application an official MSU-IIT system or
+authorize its use in real MSU-IIT evaluation-recording or conversion operations.
 
 ## Current rights status
 
@@ -12,13 +14,14 @@ license, public visibility does not give other people permission to use, copy,
 modify, or distribute the code. Do not add an open-source license until the relevant
 copyright holders have agreed on both the license and the material it covers.
 
-The following bundled assets need separate review:
+The following bundled assets are course-project context, not authorization for
+operational deployment:
 
 | Asset | Concern | Required decision before publication |
 | --- | --- | --- |
-| `src/main/resources/EvalRecorder/seal-02 (1).png` | May contain an MSU name, seal, logo, trademark, or copyrighted artwork | Obtain written authorization or remove/replace it with a cleared asset |
-| `src/main/resources/templates/evaluation-template.xlsx` | May contain institution-owned text/layout, hidden content, metadata, or third-party material | Confirm distribution rights and sanitize the workbook, or replace it with a cleared template |
-| Application and documentation references to MSU/MSU-IIT | May imply endorsement or official status | Confirm naming/branding rules and add an approved disclaimer if required |
+| `src/main/resources/EvalRecorder/seal-02 (1).png` | MSU-IIT course-project branding | Keep the course-project/non-operational disclaimer with every distribution |
+| `src/main/resources/templates/evaluation-template.xlsx` | Institutional course-project layout | Do not use it for real operational records; sanitize it before any other use |
+| Application and documentation references to MSU/MSU-IIT | Could imply endorsement or official status | Keep the non-official course-project disclaimer visible |
 | Source contributions | Copyright may be shared among authors or an institution/employer | Identify contributors and obtain the authority needed to license their work |
 
 Repository publication and release distribution are both forms of sharing. The
@@ -87,8 +90,8 @@ Do not post the sensitive material itself while asking for cleanup help.
 - [ ] Confirm who owns the application source and each contribution.
 - [ ] Choose a license with all relevant rights holders, or explicitly keep the
   repository non-public and unlicensed.
-- [ ] Obtain written permission for the MSU logo/seal or replace it.
-- [ ] Obtain permission for the evaluation template or replace it.
+- [x] Document the owner's approval for course-project use of the MSU-IIT logo and
+  template, and state that this is not an official operational system.
 - [ ] Inspect and remove workbook/image metadata and hidden content not needed at
   runtime.
 - [ ] Confirm the project name and interface do not imply unapproved endorsement.

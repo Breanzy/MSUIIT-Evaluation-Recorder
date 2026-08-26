@@ -6,17 +6,16 @@ collects the student's identifying details and evaluation date, while Apache POI
 reads the raw `.xlsx` file and writes those details and course results into the
 bundled evaluation template.
 
-> **This is not a machine-learning project.** It does not train or run a model,
-> infer results, or learn from student data. Its output is produced by deterministic
-> rules in the Java source and the workbook template.
+## Course-project disclaimer
 
-## Publication status
+This application was created solely to meet a course-project requirement. Its use
+of the MSU-IIT name, logo, and evaluation-record layout provides the required
+academic context; it is **not an official MSU-IIT system** and must not be used in
+real MSU-IIT evaluation-recording or conversion operations.
 
-This repository is technically organized for GitHub, but it is **not cleared for
-public release yet**. No software license has been granted. The MSU-branded image
-and evaluation workbook template also need an ownership and permission review.
-Read [RIGHTS-AND-PRIVACY.md](RIGHTS-AND-PRIVACY.md) before publishing or sharing
-the repository.
+No software license has been granted. Read
+[RIGHTS-AND-PRIVACY.md](RIGHTS-AND-PRIVACY.md) before publishing, sharing, or
+reusing the repository.
 
 Never commit a real raw record or generated evaluation workbook. These files can
 contain student names, identifiers, grades, and other protected information.
