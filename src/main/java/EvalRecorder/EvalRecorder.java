@@ -567,19 +567,22 @@ public class EvalRecorder extends javax.swing.JFrame {
                 for(Subject subject : course.subList)
                 {
 
-                    //Special condition for ELEC subjects, where their unique Course code will also be printed
-                    if(course.courseName.equals("ELEC"))
-                    {
-                        row.getCell(course.courseGradeAddress - 3).setCellValue(subject.courseName);
-                        row.getCell(course.courseGradeAddress - 2).setCellValue(subject.subNumber);
-                    }
-
                     //checks if the subject number in the template file matches with any of the subject numbers in the subList
                     if(subject.subNumber == row.getCell(course.courseGradeAddress - 2).getNumericCellValue() || course.courseName.equals("ELEC"))
                     {
-                        //matched number but failed grade means it will not be printed and be included in unit count
+                        //A failed grade must not be printed, counted, or moved into the elective fallback.
                         if(subject.subGrade.equals("5"))
+                        {
+                            course.subList.remove(subject);
                             break;
+                        }
+
+                        //Special condition for ELEC subjects, where their unique Course code will also be printed
+                        if(course.courseName.equals("ELEC"))
+                        {
+                            row.getCell(course.courseGradeAddress - 3).setCellValue(subject.courseName);
+                            row.getCell(course.courseGradeAddress - 2).setCellValue(subject.subNumber);
+                        }
 
                         //Prints grade as a Double number
                         else if(!subject.subGrade.equals("INC") && !subject.subGrade.equals("P") )

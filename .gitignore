@@ -55,3 +55,7 @@ Thumbs.db
 # The designated runtime template is the sole spreadsheet source asset.
 # It still requires the rights review described in RIGHTS-AND-PRIVACY.md.
 !src/main/resources/templates/evaluation-template.xlsx
+
+# The one tracked spreadsheet is a fictional structural fixture, documented in
+# samples/README.md. It is deliberately kept so contributors can test the app.
+!samples/anonymized-raw-record.xlsx

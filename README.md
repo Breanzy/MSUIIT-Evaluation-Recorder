@@ -86,6 +86,33 @@ The executable JAR is written to `target/evaluation-recorder.jar`. Run it with:
 java -jar target/evaluation-recorder.jar
 ```
 
+## Try the safe sample record
+
+[`samples/anonymized-raw-record.xlsx`](samples/anonymized-raw-record.xlsx) is a
+fictional, non-identifying fixture for trying the application. It is the only
+raw spreadsheet deliberately tracked in Git; all real records and generated
+outputs remain ignored.
+
+1. Build and start the application using one of the commands above, or press
+   **F5** in VS Code.
+2. Select **Select Raw Record File**, then choose
+   `samples/anonymized-raw-record.xlsx`.
+3. Enter clearly fictional values such as `Demo Student` and `TEST-2026-001`,
+   then select **Create Evaluation Record** and save outside the repository.
+4. Open the generated workbook and compare it with the sample rows.
+
+The sample deliberately includes numeric grades, `P`, `INC`, and a `5` so the
+legacy behavior is visible: mapped numeric grades and text grades are copied,
+while a `5` is not printed as an earned course result. It also includes one
+synthetic `CPE201` row to demonstrate the template's elective fallback. This is
+only a format/behavior test—not a model of a complete or current degree plan.
+
+The fixture follows the old template's course-code and unit mapping. Selected
+Computer Engineering course labels use the public MSU-IIT
+[course-offering context](https://msuiit.edu.ph/offices/registrar/course-offering.php?btnSearch=View+Course+Offering&department=EE%2FECE&deptcoll=SET),
+but the workbook is not an official curriculum, prospectus, or transcript.
+See [`samples/README.md`](samples/README.md) for the exact input contract.
+
 ## Run and debug in VS Code
 
 1. In VS Code, choose **File > Open Folder** and open this repository's root
