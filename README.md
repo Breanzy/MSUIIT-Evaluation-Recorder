@@ -1,5 +1,7 @@
 # Evaluation Recorder
 
+![Evaluation Recorder desktop interface](docs/images/evaluation-recorder-ui.png)
+
 Evaluation Recorder is a Java 17 desktop application that converts a structured
 course-record workbook into an evaluation-record workbook. Its Swing interface
 collects the student's identifying details and evaluation date, while Apache POI
